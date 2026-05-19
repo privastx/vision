@@ -1,0 +1,8 @@
+# Inference defaults — CLI args override these
+model: yolo26s.pt
+imgsz: 640
+conf: 0.25
+iou: 0.7
+device: 0
+half: true
+save: false

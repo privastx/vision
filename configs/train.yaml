@@ -1,0 +1,11 @@
+# Training defaults — CLI args override these
+model: yolo26s.pt
+data: data/datasets/dataset.yaml
+epochs: 100
+imgsz: 640
+batch: 16
+device: 0
+half: true
+cache: disk
+project: runs/train
+name: exp
