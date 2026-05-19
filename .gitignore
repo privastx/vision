@@ -8,3 +8,5 @@ venv/
 dist/
 build/
 .env
+*.pt
+.python-version

@@ -43,7 +43,6 @@ def run_inference(
         iou=iou,
         device=device,
         half=half,
-        progress=True,
     )
 
     if print_detections:
