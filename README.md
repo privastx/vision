@@ -2,6 +2,8 @@
 
 Computer vision project using YOLO26 for object detection on video.
 
+![Screenshot](screenshot.jpg)
+
 ## Setup
 
 ```bash
